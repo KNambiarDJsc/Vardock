@@ -615,7 +615,7 @@ describe('assistant delegation', () => {
     second.tools({ name: 'report_work', args: { status: 'needs_input', result: 'Which beta source?' } })
     const betaNotice = await model.next(main.id)
     expect(requestText(betaNotice.options)).toContain(JSON.stringify({
-      work_id: beta.id, session_id: beta.sessionId, status: 'needs_input', result: 'Which beta source?', required: "Ask the owner this question and wait for the owner's answer before delegating again.",
+      work_id: beta.id, session_id: beta.sessionId, status: 'needs_input', result: 'Which beta source?', required: "Tell the owner what this work needs and wait for the owner's answer before delegating again.",
     }))
     betaNotice.text('Which beta source should we use?')
     await main.whenIdle()
