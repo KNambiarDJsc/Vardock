@@ -414,7 +414,7 @@ export interface SearchLimits {
 ## `@deepseek-ai/dsh-assistant`
 
 - `inject`: `agents` · `sessions` · `sessionController` · `sessionPersistence` · `sessionProjections` · `sessionQuery` · `attachments` · `storageDomain` · `tools` · `permissionPresets` · `sessionTitle` · `remoteAccess` · `workspaceRegistry` · `handoffControl` · `llm` · `systemPrompt` · `approval`
-- `source`: [`packages/experimental/assistant/src/index.ts:106`](../packages/experimental/assistant/src/index.ts)
+- `source`: [`packages/experimental/assistant/src/index.ts:109`](../packages/experimental/assistant/src/index.ts)
 
 ```ts config-catalog
 /** Deployment selection for the single assistant entry. */
